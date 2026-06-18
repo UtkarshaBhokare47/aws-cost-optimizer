@@ -24,7 +24,6 @@ This project helps to reduce AWS costs by automatically stopping unused EC2 inst
 ## 🏗️ Architecture
 
 ![Architecture](images/architecture.png)
-
 ---
 
 ## 🖥️ EC2 Instance
@@ -65,10 +64,7 @@ This project helps to reduce AWS costs by automatically stopping unused EC2 inst
 
 ---
 
-## 💸 Cost Optimization
-
-![Before](images/cost-before.png)
-
+#
 ---
 
 ---
